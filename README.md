@@ -36,7 +36,8 @@ Digital-Wallet-Project/
 ├── screenshots/
 │   ├── 01_row_counts.png             # Verified pgAdmin row counts (all 9 tables)
 │   ├── 02_explain_plans.png          # EXPLAIN (ANALYZE, BUFFERS) execution plans
-│   └── 03_queries_output.png         # Verified query outputs (Q1, Q2, Q10, Q13, Q16)
+│   ├── 03_queries_output.png         # Verified query outputs (Q1, Q2, Q10, Q13, Q16)
+│   └── 04_hosted_db.png              # Hosted Render PostgreSQL instance dashboard
 └── .gitignore                        # Excludes *.csv, *.zip, .env, dataset/
 ```
 
