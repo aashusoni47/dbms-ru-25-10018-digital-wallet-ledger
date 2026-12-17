@@ -5,6 +5,9 @@
 dataset/
 data_result/
 result/
+documentation/
+sql/indexexplain
+sql/indexexplain-B
 *.log
 __pycache__/
 .DS_Store
