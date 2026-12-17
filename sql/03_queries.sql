@@ -1,4 +1,11 @@
 
+-- =============================================================================
+-- PROJECT 03 : DIGITAL WALLET AND BANKING LEDGER SYSTEM
+-- File       : sql/03_queries.sql
+-- Student    : Aashutosh Soni | ERP No.: RU-25-10018 | PostgreSQL 18.6
+-- Purpose    : All 25 numbered SQL and PL/pgSQL solutions (Q1 to Q25)
+-- =============================================================================
+
 -- QUESTION 1: TOP 20 MERCHANTS BY TOTAL PAYMENTS RECEIVED
 
 SELECT

@@ -1,7 +1,8 @@
 
 -- ============================================================
 -- PROJECT 03: DIGITAL WALLET AND BANKING LEDGER SYSTEM
--- FILE: 08_indexes_explain.sql
+-- FILE: sql/08_indexes_explain.sql
+-- STUDENT: Aashutosh Soni | ERP NO.: RU-25-10018 | PostgreSQL 18.6
 --
 -- PURPOSE:
 -- Analyze query execution plans and index usage.

@@ -1,3 +1,11 @@
+-- =============================================================================
+-- PROJECT 03 : DIGITAL WALLET AND BANKING LEDGER SYSTEM
+-- File       : sql/04_views.sql
+-- Student    : Aashutosh Soni | ERP No.: RU-25-10018 | PostgreSQL 18.6
+-- Covers     : Q15 (v_wallet_statement), Q16 (v_daily_risk_summary),
+--              Q17 (mv_hourly_merchant_volume)
+-- =============================================================================
+
 -- Q15. VIEW: WALLET STATEMENT
 
 

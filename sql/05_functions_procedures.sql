@@ -1,3 +1,11 @@
+-- =============================================================================
+-- PROJECT 03 : DIGITAL WALLET AND BANKING LEDGER SYSTEM
+-- File       : sql/05_functions_procedures.sql
+-- Student    : Aashutosh Soni | ERP No.: RU-25-10018 | PostgreSQL 18.6
+-- Covers     : Q18 (fn_wallet_balance), Q19 (fn_daily_spent),
+--              Q20 (sp_transfer), Q21 (sp_bulk_payout)
+-- =============================================================================
+
 -- Q18. FUNCTION: fn_wallet_balance
 
 

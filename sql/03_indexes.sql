@@ -1,7 +1,8 @@
 
 -- ============================================================
 -- PROJECT 3: DIGITAL WALLET AND BANKING LEDGER SYSTEM
--- FILE: 03_indexes.sql
+-- FILE: sql/03_indexes.sql
+-- STUDENT: Aashutosh Soni | ERP NO.: RU-25-10018 | PostgreSQL 18.6
 -- PURPOSE: Index creation and query optimization
 -- ============================================================
 

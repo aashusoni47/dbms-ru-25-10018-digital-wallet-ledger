@@ -3,6 +3,7 @@
 **Subject:** Database Design using PostgreSQL (`RU-600-05-00086`)  
 **Student Name:** Aashutosh Soni  
 **ERP Number:** `RU-25-10018`  
+**GitHub:** `https://github.com/aashusoni47/dbms-ru-25-10018-digital-wallet-ledger`  
 **PostgreSQL Version:** 18.6  
 
 ---

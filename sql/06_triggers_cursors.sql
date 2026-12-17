@@ -1,4 +1,12 @@
 
+-- =============================================================================
+-- PROJECT 03 : DIGITAL WALLET AND BANKING LEDGER SYSTEM
+-- File       : sql/06_triggers_cursors.sql
+-- Student    : Aashutosh Soni | ERP No.: RU-25-10018 | PostgreSQL 18.6
+-- Covers     : Q22 (wallet balance trigger), Q23 (double-entry trigger),
+--              Q24 (suspicious_login cursor)
+-- =============================================================================
+
 -- ============================================================
 -- Q22. TRIGGER: UPDATE WALLET BALANCE
 -- AFTER INSERT trigger on ledger_entries.
