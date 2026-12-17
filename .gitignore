@@ -1,0 +1,10 @@
+*.csv
+*.zip
+.env
+.env.*
+dataset/
+data_result/
+result/
+*.log
+__pycache__/
+.DS_Store
