@@ -43,4 +43,4 @@ CREATE INDEX IF NOT EXISTS idx_login_timestamp
 ON login_events(login_at);
 
 -- Update table statistics for the query planner
-ANALYZE;
+ANALYZE users, merchants, transaction_types, wallets, beneficiaries, transactions, ledger_entries, fraud_flags, login_events;
